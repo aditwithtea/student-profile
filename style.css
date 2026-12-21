@@ -1,28 +1,29 @@
 
-/* Universal Selector */
+/* UNIVERSAL SELECTOR */
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-/* Body Styling */
+/* BODY */
 body {
     font-family: Arial, sans-serif;
     background-color: #f1f5f9;
     color: #1e293b;
-    line-height: 1.6;
+    font-size: 16px;
+    line-height: 1.7;
 }
 
-/* Header */
-header {
+/* HEADER */
+.site-header {
     background-color: #312e81;
     color: white;
-    padding: 20px;
+    padding: 18px 5%;
 }
 
-/* Navigation using Flexbox */
-nav {
+/* FLEXBOX NAVIGATION */
+.nav-container {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -30,12 +31,17 @@ nav {
     gap: 15px;
 }
 
-.nav-links {
-    display: flex;
-    gap: 20px;
+.logo {
+    font-size: 22px;
+    font-weight: 700;
 }
 
-/* Navigation Links */
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
 .nav-links a {
     color: white;
     text-decoration: none;
@@ -46,65 +52,104 @@ nav {
     color: #fbbf24;
 }
 
-/* Hero Section */
+/* HERO SECTION */
 .hero {
-    text-align: center;
-    padding: 70px 20px;
     background-color: #e0e7ff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
 }
 
 .hero h1 {
-    color: #312e81;
     font-size: 2.5rem;
+    color: #312e81;
+    line-height: 1.2;
 }
 
-.hero p {
-    margin: 15px 0 25px;
-}
-
-/* Button */
-.btn {
+.primary-button {
     display: inline-block;
     background-color: #4f46e5;
     color: white;
-    padding: 10px 20px;
+    padding: 10px 22px;
     border: none;
     border-radius: 8px;
+    margin-top: 22px;
     text-decoration: none;
     cursor: pointer;
 }
 
-.btn:hover {
+.primary-button:hover {
     background-color: #3730a3;
 }
 
-/* Content Sections */
-.content {
+/* CONTENT SECTIONS */
+.content-section {
     background-color: white;
-    padding: 25px;
-    margin: 25px auto;
-    max-width: 850px;
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 30px;
     border: 1px solid #cbd5e1;
-    border-radius: 12px;
+    border-radius: 14px;
 }
 
-.content h2 {
-    color: #4338ca;
+.content-section h2 {
+    color: #3730a3;
+    font-size: 26px;
     margin-bottom: 15px;
 }
 
-/* Lists */
-ul {
-    padding-left: 25px;
+.subheading {
+    color: #4338ca;
+    font-size: 20px;
+    margin-top: 25px;
+    margin-bottom: 12px;
 }
 
-/* Table */
+/* COMPARISON CARDS */
+.comparison-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.info-card {
+    flex: 1 1 250px;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 12px;
+}
+
+.info-card h3 {
+    color: #4338ca;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+/* EXAMPLE BOX */
+.example-box {
+    background-color: #eef2ff;
+    border-left: 5px solid #4f46e5;
+    padding: 18px;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+/* TABLE */
 table {
     width: 100%;
     border-collapse: collapse;
+    margin: 20px 0;
 }
 
-th, td {
+th,
+td {
     border: 1px solid #cbd5e1;
     padding: 12px;
     text-align: left;
@@ -112,43 +157,204 @@ th, td {
 
 th {
     background-color: #e0e7ff;
+    color: #312e81;
 }
 
-/* Form */
-form label {
-    display: block;
+/* LISTS */
+ul,
+ol {
+    padding-left: 25px;
+    margin: 12px 0;
+}
+
+/* CODE EXAMPLES */
+pre {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    margin: 15px 0;
+}
+
+code {
+    font-family: Consolas, monospace;
+}
+
+.info-card code {
+    display: inline-block;
+    margin: 8px 0;
+    background-color: #e0e7ff;
+    color: #312e81;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+/* HTML DEMONSTRATION */
+.demo-box {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    padding: 20px;
     margin-top: 15px;
+    border-radius: 10px;
+}
+
+.demo-h1 {
+    font-size: 30px;
+    color: #312e81;
+}
+
+/* FORM */
+.demo-form {
+    background-color: #f8fafc;
+    padding: 22px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.demo-form label {
+    display: block;
+    margin-top: 14px;
     font-weight: bold;
 }
 
-form input {
+.demo-form input:not([type="checkbox"]) {
     width: 100%;
-    padding: 10px;
+    padding: 11px;
     margin-top: 5px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #94a3b8;
     border-radius: 6px;
 }
 
-/* Footer */
-footer {
-    background-color: #312e81;
+.demo-form .checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.demo-form button {
+    margin-top: 18px;
+}
+
+/* COLOUR DEMONSTRATION */
+.colour-demo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.colour-swatch {
+    flex: 1 1 180px;
+    padding: 20px;
+    border-radius: 8px;
     color: white;
+    font-weight: bold;
+}
+
+.named {
+    background-color: navy;
+}
+
+.hex {
+    background-color: #4f46e5;
+}
+
+.rgb {
+    background-color: rgb(79, 70, 229);
+}
+
+/* BOX MODEL DEMONSTRATION */
+.box-model-demo {
+    background-color: #f1f5f9;
+    padding: 25px;
+    margin-top: 20px;
     text-align: center;
+    border-radius: 10px;
+}
+
+.box-margin {
+    background-color: #fde68a;
+    padding: 20px;
+    border: 2px dashed #d97706;
+}
+
+.box-border {
+    background-color: #bfdbfe;
+    border: 5px solid #2563eb;
+    padding: 18px;
+}
+
+.box-padding {
+    background-color: #bbf7d0;
     padding: 20px;
 }
 
-/* Responsive Design */
+.box-content {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #64748b;
+    font-weight: bold;
+}
+
+/* FLEXBOX DEMONSTRATION */
+.flex-demo {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: #e0e7ff;
+    padding: 25px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.flex-demo div {
+    background-color: #4f46e5;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    flex: 1 1 120px;
+}
+
+/* FOOTER */
+.page-footer {
+    background-color: #312e81;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+.page-footer h2 {
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE DESIGN */
 @media (max-width: 600px) {
-    nav {
+
+    .nav-container {
         flex-direction: column;
     }
 
     .nav-links {
-        flex-wrap: wrap;
         justify-content: center;
     }
 
     .hero h1 {
         font-size: 2rem;
     }
+
+    .content-section {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .comparison-grid {
+        flex-direction: column;
+    }
+
 }
